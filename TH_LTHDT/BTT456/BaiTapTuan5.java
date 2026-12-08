@@ -1,3 +1,5 @@
+package BTT456;
+
 import java.util.Scanner;
 
 public class BaiTapTuan5 {

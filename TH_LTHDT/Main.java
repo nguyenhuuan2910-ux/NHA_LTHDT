@@ -1,8 +1,6 @@
-
 import java.util.ArrayList;
 import java.util.Scanner;
 
-// Lớp cơ sở Sach (không có từ khóa public)
 abstract class Sach {
     protected String maSach;
     protected String ngayNhap;
@@ -120,7 +118,7 @@ public class Main {
             System.out.println("5. Tính trung bình cộng đơn giá các sách tham khảo");
             System.out.println("6. Xuất sách giáo khoa của nhà xuất bản X");
             System.out.println("0. Thoát");
-            System.out.print("Chọn chức năng: ");
+            System.out.print("Chọn : ");
             chon = Integer.parseInt(scanner.nextLine());
 
             switch (chon) {
